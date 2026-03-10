@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <h1>Student Record Management System</h1>
+     <!--Student Record Form-->
+
+    <form id="studentForm">
+  student name: <input type="text" id="name" name="name" placeholder="Student Name" required>
+  marks: <input type="number"id="mark1" placeholder="DSA" required>
+  <input type="number" id="mark2" placeholder="SAD" required>
+  <input type="number" id="mark3" placeholder="Java" required>
+  <button type ="submit">Add Record</button>
+
+    </form>
+    <!--Student Data Tools-->
+    <table>
+        <thead> 
+            <tr>
+        <th>Student Name</th>
+        <th>Total</th>
+        <th>Average</th>
+        <th>Result</th>
+        <th>Action</th>
+             </tr>
+           </thead>
+        <tbody id="studentTableBody">
+        <!--data being inserted form JS-->
+    </tbody>
+
+    </table>
+    <script src="index.js"></script>
+    
+</body>
+</html>
